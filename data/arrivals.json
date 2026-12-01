@@ -6220,6 +6220,12 @@
     "routeid": "dgb:1000009300",
     "routeno": "급행9-3",
     "source": "bis"
+   },
+   {
+    "arrival_time": "2026-12-02T08:03:13+09:00",
+    "routeid": "88520",
+    "routeno": "885",
+    "source": "bis"
    }
   ]
  },
@@ -10793,6 +10799,12 @@
     "arrival_time": "2026-12-02T07:44:59+09:00",
     "routeid": "30010",
     "routeno": "300",
+    "source": "bis"
+   },
+   {
+    "arrival_time": "2026-12-02T07:54:12+09:00",
+    "routeid": "885-111",
+    "routeno": "885-1",
     "source": "bis"
    }
   ]
