@@ -7006,9 +7006,15 @@
     "source": "bis"
    },
    {
-    "arrival_time": "2026-12-07T12:16:53+09:00",
-    "routeid": "30020",
+    "arrival_time": "2026-12-07T12:21:01+09:00",
+    "routeid": "CGB30020",
     "routeno": "300",
+    "source": "tago"
+   },
+   {
+    "arrival_time": "2026-12-07T13:09:57+09:00",
+    "routeid": "88520",
+    "routeno": "885",
     "source": "bis"
    }
   ]
@@ -12181,6 +12187,12 @@
     "arrival_time": "2026-12-07T12:01:54+09:00",
     "routeid": "DGB1000009300",
     "routeno": "급행9-3",
+    "source": "tago"
+   },
+   {
+    "arrival_time": "2026-12-07T12:58:19+09:00",
+    "routeid": "GMB88510",
+    "routeno": "885",
     "source": "tago"
    }
   ]
