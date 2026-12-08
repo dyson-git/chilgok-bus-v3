@@ -6,7 +6,7 @@
    "min_time": "06:43",
    "max_time": "06:50",
    "avg_time": "06:48",
-   "sample_count": 30
+   "sample_count": 29
   },
   {
    "routeno": "칠곡3",
@@ -14,7 +14,7 @@
    "min_time": "07:00",
    "max_time": "07:06",
    "avg_time": "07:03",
-   "sample_count": 29
+   "sample_count": 28
   },
   {
    "routeno": "885",
@@ -29,8 +29,8 @@
    "slot_index": 1,
    "min_time": "07:23",
    "max_time": "07:30",
-   "avg_time": "07:26",
-   "sample_count": 28
+   "avg_time": "07:25",
+   "sample_count": 27
   },
   {
    "routeno": "885",
@@ -46,7 +46,7 @@
    "min_time": "08:30",
    "max_time": "08:45",
    "avg_time": "08:36",
-   "sample_count": 30
+   "sample_count": 29
   },
   {
    "routeno": "칠곡3",
@@ -54,7 +54,7 @@
    "min_time": "08:45",
    "max_time": "08:49",
    "avg_time": "08:47",
-   "sample_count": 19
+   "sample_count": 18
   },
   {
    "routeno": "300",
@@ -70,7 +70,7 @@
    "min_time": "09:24",
    "max_time": "09:29",
    "avg_time": "09:27",
-   "sample_count": 30
+   "sample_count": 29
   },
   {
    "routeno": "칠곡3",
@@ -78,7 +78,7 @@
    "min_time": "09:45",
    "max_time": "10:00",
    "avg_time": "09:52",
-   "sample_count": 30
+   "sample_count": 29
   },
   {
    "routeno": "칠곡3",
@@ -86,7 +86,7 @@
    "min_time": "10:02",
    "max_time": "10:06",
    "avg_time": "10:05",
-   "sample_count": 26
+   "sample_count": 25
   },
   {
    "routeno": "885",
@@ -102,7 +102,7 @@
    "min_time": "11:22",
    "max_time": "11:29",
    "avg_time": "11:26",
-   "sample_count": 30
+   "sample_count": 29
   },
   {
    "routeno": "300",
@@ -110,23 +110,23 @@
    "min_time": "12:13",
    "max_time": "12:26",
    "avg_time": "12:20",
-   "sample_count": 21
+   "sample_count": 20
   },
   {
    "routeno": "885",
    "slot_index": 4,
    "min_time": "13:06",
-   "max_time": "13:21",
-   "avg_time": "13:11",
-   "sample_count": 10
+   "max_time": "13:19",
+   "avg_time": "13:10",
+   "sample_count": 9
   },
   {
    "routeno": "급행9-3",
    "slot_index": 4,
    "min_time": "13:24",
-   "max_time": "13:31",
+   "max_time": "13:28",
    "avg_time": "13:27",
-   "sample_count": 30
+   "sample_count": 29
   },
   {
    "routeno": "칠곡3",
@@ -134,7 +134,7 @@
    "min_time": "13:40",
    "max_time": "13:50",
    "avg_time": "13:46",
-   "sample_count": 30
+   "sample_count": 29
   },
   {
    "routeno": "칠곡3",
@@ -142,7 +142,7 @@
    "min_time": "13:55",
    "max_time": "14:00",
    "avg_time": "13:58",
-   "sample_count": 22
+   "sample_count": 21
   },
   {
    "routeno": "칠곡3",
@@ -150,7 +150,7 @@
    "min_time": "15:00",
    "max_time": "15:10",
    "avg_time": "15:05",
-   "sample_count": 29
+   "sample_count": 28
   },
   {
    "routeno": "칠곡3",
@@ -158,7 +158,7 @@
    "min_time": "15:16",
    "max_time": "15:19",
    "avg_time": "15:17",
-   "sample_count": 25
+   "sample_count": 24
   },
   {
    "routeno": "급행9-3",
@@ -166,7 +166,7 @@
    "min_time": "15:23",
    "max_time": "15:30",
    "avg_time": "15:26",
-   "sample_count": 30
+   "sample_count": 29
   },
   {
    "routeno": "300",
@@ -174,7 +174,7 @@
    "min_time": "16:06",
    "max_time": "16:16",
    "avg_time": "16:11",
-   "sample_count": 25
+   "sample_count": 24
   },
   {
    "routeno": "급행9-3",
@@ -182,7 +182,7 @@
    "min_time": "17:23",
    "max_time": "17:29",
    "avg_time": "17:26",
-   "sample_count": 30
+   "sample_count": 29
   },
   {
    "routeno": "885",
@@ -205,8 +205,8 @@
    "slot_index": 11,
    "min_time": "18:55",
    "max_time": "19:05",
-   "avg_time": "19:00",
-   "sample_count": 30
+   "avg_time": "19:01",
+   "sample_count": 29
   },
   {
    "routeno": "칠곡3",
@@ -214,7 +214,7 @@
    "min_time": "19:09",
    "max_time": "19:19",
    "avg_time": "19:11",
-   "sample_count": 20
+   "sample_count": 19
   },
   {
    "routeno": "급행9-3",
@@ -222,15 +222,15 @@
    "min_time": "19:23",
    "max_time": "19:30",
    "avg_time": "19:26",
-   "sample_count": 30
+   "sample_count": 29
   },
   {
    "routeno": "300",
    "slot_index": 4,
    "min_time": "19:55",
-   "max_time": "20:06",
-   "avg_time": "19:59",
-   "sample_count": 13
+   "max_time": "20:02",
+   "avg_time": "19:58",
+   "sample_count": 12
   },
   {
    "routeno": "칠곡3",
@@ -238,7 +238,7 @@
    "min_time": "20:13",
    "max_time": "20:20",
    "avg_time": "20:15",
-   "sample_count": 25
+   "sample_count": 24
   },
   {
    "routeno": "칠곡3",
@@ -254,7 +254,7 @@
    "min_time": "20:27",
    "max_time": "20:34",
    "avg_time": "20:29",
-   "sample_count": 18
+   "sample_count": 17
   },
   {
    "routeno": "급행9-3",
@@ -262,7 +262,7 @@
    "min_time": "21:23",
    "max_time": "21:29",
    "avg_time": "21:26",
-   "sample_count": 30
+   "sample_count": 29
   },
   {
    "routeno": "칠곡3",
@@ -270,7 +270,7 @@
    "min_time": "21:28",
    "max_time": "21:40",
    "avg_time": "21:35",
-   "sample_count": 30
+   "sample_count": 29
   },
   {
    "routeno": "칠곡3",
@@ -278,7 +278,7 @@
    "min_time": "21:42",
    "max_time": "21:49",
    "avg_time": "21:45",
-   "sample_count": 14
+   "sample_count": 13
   }
  ],
  "dongmyeong": [
@@ -296,7 +296,7 @@
    "min_time": "07:04",
    "max_time": "07:16",
    "avg_time": "07:11",
-   "sample_count": 16
+   "sample_count": 15
   },
   {
    "routeno": "300",
@@ -304,7 +304,7 @@
    "min_time": "07:40",
    "max_time": "07:49",
    "avg_time": "07:44",
-   "sample_count": 16
+   "sample_count": 15
   },
   {
    "routeno": "급행9-3",
@@ -312,7 +312,7 @@
    "min_time": "07:51",
    "max_time": "07:56",
    "avg_time": "07:52",
-   "sample_count": 24
+   "sample_count": 23
   },
   {
    "routeno": "885-1",
@@ -320,7 +320,7 @@
    "min_time": "07:45",
    "max_time": "08:03",
    "avg_time": "07:53",
-   "sample_count": 28
+   "sample_count": 27
   },
   {
    "routeno": "칠곡3",
@@ -328,7 +328,7 @@
    "min_time": "07:55",
    "max_time": "08:06",
    "avg_time": "08:00",
-   "sample_count": 22
+   "sample_count": 21
   },
   {
    "routeno": "칠곡3",
@@ -336,15 +336,15 @@
    "min_time": "09:41",
    "max_time": "10:04",
    "avg_time": "09:47",
-   "sample_count": 24
+   "sample_count": 23
   },
   {
    "routeno": "885",
    "slot_index": 2,
    "min_time": "09:45",
-   "max_time": "10:03",
+   "max_time": "09:58",
    "avg_time": "09:54",
-   "sample_count": 21
+   "sample_count": 20
   },
   {
    "routeno": "급행9-3",
@@ -352,7 +352,7 @@
    "min_time": "09:59",
    "max_time": "10:07",
    "avg_time": "10:02",
-   "sample_count": 25
+   "sample_count": 24
   },
   {
    "routeno": "300",
@@ -360,7 +360,7 @@
    "min_time": "10:48",
    "max_time": "11:01",
    "avg_time": "10:52",
-   "sample_count": 16
+   "sample_count": 15
   },
   {
    "routeno": "칠곡3",
@@ -368,7 +368,7 @@
    "min_time": "10:58",
    "max_time": "11:15",
    "avg_time": "11:04",
-   "sample_count": 25
+   "sample_count": 24
   },
   {
    "routeno": "급행9-3",
@@ -376,7 +376,7 @@
    "min_time": "11:59",
    "max_time": "12:06",
    "avg_time": "12:02",
-   "sample_count": 27
+   "sample_count": 26
   },
   {
    "routeno": "885",
@@ -384,7 +384,7 @@
    "min_time": "12:49",
    "max_time": "13:08",
    "avg_time": "12:57",
-   "sample_count": 21
+   "sample_count": 20
   },
   {
    "routeno": "급행9-3",
@@ -392,7 +392,7 @@
    "min_time": "13:58",
    "max_time": "14:06",
    "avg_time": "14:02",
-   "sample_count": 22
+   "sample_count": 21
   },
   {
    "routeno": "300",
@@ -408,7 +408,7 @@
    "min_time": "14:57",
    "max_time": "15:05",
    "avg_time": "15:01",
-   "sample_count": 26
+   "sample_count": 25
   },
   {
    "routeno": "급행9-3",
@@ -416,7 +416,7 @@
    "min_time": "15:58",
    "max_time": "16:04",
    "avg_time": "16:02",
-   "sample_count": 22
+   "sample_count": 21
   },
   {
    "routeno": "칠곡3",
@@ -424,7 +424,7 @@
    "min_time": "16:09",
    "max_time": "16:20",
    "avg_time": "16:12",
-   "sample_count": 24
+   "sample_count": 23
   },
   {
    "routeno": "885",
@@ -440,15 +440,15 @@
    "min_time": "17:58",
    "max_time": "18:06",
    "avg_time": "18:02",
-   "sample_count": 20
+   "sample_count": 19
   },
   {
    "routeno": "300",
    "slot_index": 4,
    "min_time": "17:57",
    "max_time": "18:09",
-   "avg_time": "18:03",
-   "sample_count": 23
+   "avg_time": "18:04",
+   "sample_count": 22
   },
   {
    "routeno": "885",
@@ -456,7 +456,7 @@
    "min_time": "18:17",
    "max_time": "18:38",
    "avg_time": "18:26",
-   "sample_count": 24
+   "sample_count": 23
   },
   {
    "routeno": "급행9-3",
@@ -464,7 +464,7 @@
    "min_time": "20:00",
    "max_time": "20:06",
    "avg_time": "20:02",
-   "sample_count": 25
+   "sample_count": 24
   },
   {
    "routeno": "칠곡3",
@@ -472,7 +472,7 @@
    "min_time": "20:04",
    "max_time": "20:13",
    "avg_time": "20:06",
-   "sample_count": 25
+   "sample_count": 24
   },
   {
    "routeno": "칠곡3",
@@ -480,7 +480,7 @@
    "min_time": "21:23",
    "max_time": "21:34",
    "avg_time": "21:24",
-   "sample_count": 25
+   "sample_count": 24
   },
   {
    "routeno": "급행9-3",
