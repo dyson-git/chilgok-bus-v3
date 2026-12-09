@@ -12616,6 +12616,12 @@
     "routeid": "GMB88510",
     "routeno": "885",
     "source": "tago"
+   },
+   {
+    "arrival_time": "2026-12-09T12:55:24+09:00",
+    "routeid": "88510",
+    "routeno": "885",
+    "source": "bis"
    }
   ]
  }
