@@ -7268,16 +7268,10 @@
     "source": "bis"
    },
    {
-    "arrival_time": "2026-12-09T13:49:31+09:00",
-    "routeid": "dgb:4090003014",
+    "arrival_time": "2026-12-09T13:50:33+09:00",
+    "routeid": "DGB4090003014",
     "routeno": "칠곡3",
-    "source": "bis"
-   },
-   {
-    "arrival_time": "2026-12-09T13:59:57+09:00",
-    "routeid": "dgb:4090003014",
-    "routeno": "칠곡3",
-    "source": "bis"
+    "source": "tago"
    }
   ]
  },
