@@ -262,7 +262,7 @@
    "min_time": "21:23",
    "max_time": "21:29",
    "avg_time": "21:26",
-   "sample_count": 29
+   "sample_count": 30
   },
   {
    "routeno": "칠곡3",
@@ -479,8 +479,8 @@
    "slot_index": 8,
    "min_time": "21:23",
    "max_time": "21:34",
-   "avg_time": "21:24",
-   "sample_count": 23
+   "avg_time": "21:25",
+   "sample_count": 24
   },
   {
    "routeno": "급행9-3",
