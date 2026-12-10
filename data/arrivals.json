@@ -7488,10 +7488,22 @@
   ],
   "2026-12-11": [
    {
-    "arrival_time": "2026-12-11T06:50:42+09:00",
+    "arrival_time": "2026-12-11T06:50:13+09:00",
+    "routeid": "DGB4090003001",
+    "routeno": "칠곡3",
+    "source": "tago"
+   },
+   {
+    "arrival_time": "2026-12-11T07:03:45+09:00",
     "routeid": "dgb:4090003001",
     "routeno": "칠곡3",
     "source": "bis"
+   },
+   {
+    "arrival_time": "2026-12-11T07:23:24+09:00",
+    "routeid": "DGB1000009300",
+    "routeno": "급행9-3",
+    "source": "tago"
    }
   ]
  },
@@ -12956,9 +12968,15 @@
   ],
   "2026-12-11": [
    {
-    "arrival_time": "2026-12-11T06:46:16+09:00",
-    "routeid": "dgb:4090003023",
+    "arrival_time": "2026-12-11T06:46:27+09:00",
+    "routeid": "DGB4090003023",
     "routeno": "칠곡3",
+    "source": "tago"
+   },
+   {
+    "arrival_time": "2026-12-11T07:10:54+09:00",
+    "routeid": "88510",
+    "routeno": "885",
     "source": "bis"
    }
   ]
