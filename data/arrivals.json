@@ -13028,9 +13028,15 @@
     "source": "tago"
    },
    {
-    "arrival_time": "2026-12-11T09:56:45+09:00",
-    "routeid": "88510",
+    "arrival_time": "2026-12-11T09:58:19+09:00",
+    "routeid": "GMB88510",
     "routeno": "885",
+    "source": "tago"
+   },
+   {
+    "arrival_time": "2026-12-11T11:02:25+09:00",
+    "routeid": "dgb:4090003001",
+    "routeno": "칠곡3",
     "source": "bis"
    }
   ]
