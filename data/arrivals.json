@@ -8404,10 +8404,10 @@
     "source": "tago"
    },
    {
-    "arrival_time": "2026-12-16T13:48:12+09:00",
-    "routeid": "dgb:4090003014",
+    "arrival_time": "2026-12-16T13:45:37+09:00",
+    "routeid": "DGB4090003014",
     "routeno": "칠곡3",
-    "source": "bis"
+    "source": "tago"
    },
    {
     "arrival_time": "2026-12-16T13:58:47+09:00",
