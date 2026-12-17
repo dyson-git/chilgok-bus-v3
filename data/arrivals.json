@@ -8634,10 +8634,10 @@
     "source": "bis"
    },
    {
-    "arrival_time": "2026-12-17T20:19:41+09:00",
-    "routeid": "dgb:4090003011",
+    "arrival_time": "2026-12-17T20:20:22+09:00",
+    "routeid": "DGB4090003011",
     "routeno": "칠곡3",
-    "source": "bis"
+    "source": "tago"
    }
   ]
  },
