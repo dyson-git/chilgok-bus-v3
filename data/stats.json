@@ -150,7 +150,7 @@
    "min_time": "15:00",
    "max_time": "15:10",
    "avg_time": "15:04",
-   "sample_count": 28
+   "sample_count": 29
   },
   {
    "routeno": "칠곡3",
@@ -384,7 +384,7 @@
    "min_time": "14:01",
    "max_time": "14:06",
    "avg_time": "14:03",
-   "sample_count": 17
+   "sample_count": 18
   },
   {
    "routeno": "300",
