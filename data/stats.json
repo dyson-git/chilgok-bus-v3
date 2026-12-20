@@ -381,7 +381,7 @@
   {
    "routeno": "급행9-3",
    "slot_index": 4,
-   "min_time": "14:00",
+   "min_time": "14:01",
    "max_time": "14:06",
    "avg_time": "14:03",
    "sample_count": 19

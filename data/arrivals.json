@@ -15470,10 +15470,10 @@
     "source": "tago"
    },
    {
-    "arrival_time": "2026-12-20T14:00:26+09:00",
-    "routeid": "dgb:1000009300",
+    "arrival_time": "2026-12-20T14:01:43+09:00",
+    "routeid": "DGB1000009300",
     "routeno": "급행9-3",
-    "source": "bis"
+    "source": "tago"
    },
    {
     "arrival_time": "2026-12-20T14:07:43+09:00",
