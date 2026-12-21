@@ -9284,10 +9284,10 @@
     "source": "bis"
    },
    {
-    "arrival_time": "2026-12-21T20:16:12+09:00",
-    "routeid": "dgb:4090003011",
+    "arrival_time": "2026-12-21T20:15:28+09:00",
+    "routeid": "DGB4090003011",
     "routeno": "칠곡3",
-    "source": "bis"
+    "source": "tago"
    },
    {
     "arrival_time": "2026-12-21T20:30:52+09:00",
