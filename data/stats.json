@@ -432,15 +432,15 @@
    "min_time": "17:57",
    "max_time": "18:09",
    "avg_time": "18:02",
-   "sample_count": 20
+   "sample_count": 21
   },
   {
    "routeno": "급행9-3",
    "slot_index": 6,
-   "min_time": "18:00",
+   "min_time": "17:58",
    "max_time": "18:06",
    "avg_time": "18:02",
-   "sample_count": 17
+   "sample_count": 18
   },
   {
    "routeno": "885",
