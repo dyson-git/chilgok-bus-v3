@@ -9206,10 +9206,10 @@
     "source": "bis"
    },
    {
-    "arrival_time": "2026-12-21T12:22:20+09:00",
-    "routeid": "30020",
+    "arrival_time": "2026-12-21T12:22:06+09:00",
+    "routeid": "CGB30020",
     "routeno": "300",
-    "source": "bis"
+    "source": "tago"
    }
   ]
  },
