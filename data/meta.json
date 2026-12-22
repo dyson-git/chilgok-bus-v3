@@ -1,11 +1,11 @@
 {
- "built_at": "2026-12-22T17:46:49+09:00",
+ "built_at": "2026-12-22T18:42:19+09:00",
  "rounds": {
-  "hakmyeong": 11595,
-  "dongmyeong": 11595
+  "hakmyeong": 11606,
+  "dongmyeong": 11606
  },
  "arrivals": {
   "hakmyeong": 1550,
-  "dongmyeong": 1074
+  "dongmyeong": 1075
  }
 }
