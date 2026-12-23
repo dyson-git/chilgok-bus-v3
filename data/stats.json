@@ -38,7 +38,7 @@
    "min_time": "08:02",
    "max_time": "08:13",
    "avg_time": "08:06",
-   "sample_count": 10
+   "sample_count": 11
   },
   {
    "routeno": "칠곡3",
@@ -46,7 +46,7 @@
    "min_time": "08:27",
    "max_time": "08:45",
    "avg_time": "08:35",
-   "sample_count": 29
+   "sample_count": 30
   },
   {
    "routeno": "칠곡3",
@@ -312,7 +312,7 @@
    "min_time": "07:44",
    "max_time": "08:09",
    "avg_time": "07:52",
-   "sample_count": 25
+   "sample_count": 26
   },
   {
    "routeno": "급행9-3",
@@ -328,7 +328,7 @@
    "min_time": "07:56",
    "max_time": "08:10",
    "avg_time": "08:01",
-   "sample_count": 18
+   "sample_count": 19
   },
   {
    "routeno": "칠곡3",
