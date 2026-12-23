@@ -9620,10 +9620,22 @@
   ],
   "2026-12-24": [
    {
-    "arrival_time": "2026-12-24T06:50:55+09:00",
+    "arrival_time": "2026-12-24T06:45:19+09:00",
+    "routeid": "DGB4090003001",
+    "routeno": "칠곡3",
+    "source": "tago"
+   },
+   {
+    "arrival_time": "2026-12-24T07:04:05+09:00",
     "routeid": "dgb:4090003001",
     "routeno": "칠곡3",
     "source": "bis"
+   },
+   {
+    "arrival_time": "2026-12-24T07:25:19+09:00",
+    "routeid": "DGB1000009300",
+    "routeno": "급행9-3",
+    "source": "tago"
    }
   ]
  },
@@ -16323,6 +16335,12 @@
     "arrival_time": "2026-12-24T06:45:22+09:00",
     "routeid": "dgb:4090003023",
     "routeno": "칠곡3",
+    "source": "bis"
+   },
+   {
+    "arrival_time": "2026-12-24T07:11:21+09:00",
+    "routeid": "88510",
+    "routeno": "885",
     "source": "bis"
    }
   ]
