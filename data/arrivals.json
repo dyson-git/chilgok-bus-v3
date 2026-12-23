@@ -9520,6 +9520,12 @@
     "routeid": "DGB4090003001",
     "routeno": "칠곡3",
     "source": "tago"
+   },
+   {
+    "arrival_time": "2026-12-23T11:27:35+09:00",
+    "routeid": "dgb:1000009300",
+    "routeno": "급행9-3",
+    "source": "bis"
    }
   ]
  },
@@ -16139,6 +16145,12 @@
     "arrival_time": "2026-12-23T09:59:22+09:00",
     "routeid": "88510",
     "routeno": "885",
+    "source": "bis"
+   },
+   {
+    "arrival_time": "2026-12-23T11:29:35+09:00",
+    "routeid": "dgb:4090003001",
+    "routeno": "칠곡3",
     "source": "bis"
    }
   ]
