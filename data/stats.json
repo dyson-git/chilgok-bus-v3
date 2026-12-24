@@ -423,16 +423,16 @@
    "slot_index": 5,
    "min_time": "15:58",
    "max_time": "16:06",
-   "avg_time": "16:02",
-   "sample_count": 18
+   "avg_time": "16:01",
+   "sample_count": 19
   },
   {
    "routeno": "칠곡3",
    "slot_index": 8,
    "min_time": "16:10",
-   "max_time": "16:14",
+   "max_time": "16:16",
    "avg_time": "16:12",
-   "sample_count": 19
+   "sample_count": 20
   },
   {
    "routeno": "885",
