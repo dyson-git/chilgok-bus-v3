@@ -4,7 +4,7 @@
    "routeno": "칠곡3",
    "slot_index": 1,
    "min_time": "06:43",
-   "max_time": "06:51",
+   "max_time": "06:50",
    "avg_time": "06:48",
    "sample_count": 30
   },
@@ -14,7 +14,7 @@
    "min_time": "07:00",
    "max_time": "07:06",
    "avg_time": "07:03",
-   "sample_count": 28
+   "sample_count": 29
   },
   {
    "routeno": "885",
@@ -30,7 +30,7 @@
    "min_time": "07:23",
    "max_time": "07:30",
    "avg_time": "07:25",
-   "sample_count": 27
+   "sample_count": 28
   },
   {
    "routeno": "885",
@@ -312,7 +312,7 @@
    "min_time": "07:38",
    "max_time": "07:47",
    "avg_time": "07:42",
-   "sample_count": 13
+   "sample_count": 14
   },
   {
    "routeno": "885-1",
@@ -320,7 +320,7 @@
    "min_time": "07:44",
    "max_time": "08:09",
    "avg_time": "07:52",
-   "sample_count": 25
+   "sample_count": 26
   },
   {
    "routeno": "급행9-3",
