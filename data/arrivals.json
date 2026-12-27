@@ -10309,6 +10309,14 @@
     "routeno": "칠곡3",
     "source": "bis"
    }
+  ],
+  "2026-12-28": [
+   {
+    "arrival_time": "2026-12-28T06:49:21+09:00",
+    "routeid": "dgb:4090003001",
+    "routeno": "칠곡3",
+    "source": "bis"
+   }
   ]
  },
  "dongmyeong": {
@@ -17438,6 +17446,20 @@
    {
     "arrival_time": "2026-12-27T21:23:21+09:00",
     "routeid": "DGB4090003011",
+    "routeno": "칠곡3",
+    "source": "tago"
+   },
+   {
+    "arrival_time": "2026-12-27T22:01:46+09:00",
+    "routeid": "DGB1000009300",
+    "routeno": "급행9-3",
+    "source": "tago"
+   }
+  ],
+  "2026-12-28": [
+   {
+    "arrival_time": "2026-12-28T06:44:25+09:00",
+    "routeid": "DGB4090003023",
     "routeno": "칠곡3",
     "source": "tago"
    }
