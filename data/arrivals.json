@@ -17272,6 +17272,12 @@
     "routeid": "DGB1000009300",
     "routeno": "급행9-3",
     "source": "tago"
+   },
+   {
+    "arrival_time": "2026-12-27T10:52:33+09:00",
+    "routeid": "30010",
+    "routeno": "300",
+    "source": "bis"
    }
   ]
  }
