@@ -17530,10 +17530,10 @@
     "source": "bis"
    },
    {
-    "arrival_time": "2026-12-28T10:40:50+09:00",
-    "routeid": "88510",
+    "arrival_time": "2026-12-28T10:43:19+09:00",
+    "routeid": "GMB88510",
     "routeno": "885",
-    "source": "bis"
+    "source": "tago"
    }
   ]
  }
