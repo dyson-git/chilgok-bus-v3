@@ -270,15 +270,15 @@
    "min_time": "21:30",
    "max_time": "21:40",
    "avg_time": "21:35",
-   "sample_count": 29
+   "sample_count": 30
   },
   {
    "routeno": "칠곡3",
    "slot_index": 16,
    "min_time": "21:44",
    "max_time": "21:47",
-   "avg_time": "21:45",
-   "sample_count": 15
+   "avg_time": "21:46",
+   "sample_count": 16
   }
  ],
  "dongmyeong": [
