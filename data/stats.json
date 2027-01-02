@@ -462,17 +462,17 @@
    "routeno": "급행9-3",
    "slot_index": 6,
    "min_time": "17:58",
-   "max_time": "18:03",
+   "max_time": "18:04",
    "avg_time": "18:02",
-   "sample_count": 17
+   "sample_count": 18
   },
   {
    "routeno": "885",
    "slot_index": 6,
    "min_time": "18:08",
    "max_time": "18:33",
-   "avg_time": "18:23",
-   "sample_count": 19
+   "avg_time": "18:22",
+   "sample_count": 20
   },
   {
    "routeno": "885",
